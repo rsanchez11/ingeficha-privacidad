@@ -29,12 +29,12 @@
 </head>
 <body>
   <h1>Política de privacidad de IngeFicha</h1>
-  <div class="updated">Última actualización: 14 de agosto de 2026</div>
+  <div class="updated">Última actualización: 23 de agosto de 2026</div>
 
-  <p>IngeFicha es una aplicación desarrollada por Ingemat para uso interno de sus empleados, cuya única función es recordar los horarios de fichaje (entrada, salida y vuelta de comer) mediante notificaciones configurables por el propio usuario.</p>
+  <p>IngeFicha es una aplicación desarrollada por Ingemat para uso interno de sus empleados. Sus funciones son recordar los horarios de fichaje (entrada, salida y vuelta de comer) mediante notificaciones configurables por el propio usuario, ofrecer un acceso directo a la aplicación de vending SimpliVend y mostrar las reuniones del día tomadas del calendario ya sincronizado en el dispositivo.</p>
 
   <h2>Datos que recopila la aplicación</h2>
-  <p>IngeFicha <strong>no recopila, almacena en servidores externos, ni comparte con terceros ningún dato personal</strong>. Toda la configuración que introduces (horas, días activos, minutos de posponer) se guarda <strong>únicamente en tu propio dispositivo</strong>, en el almacenamiento privado de la aplicación, y nunca sale de tu móvil.</p>
+  <p>IngeFicha <strong>no recopila, almacena en servidores externos, ni comparte con terceros ningún dato personal</strong>. Toda la configuración que introduces (horas, días activos, minutos de posponer, calendarios seleccionados) se guarda <strong>únicamente en tu propio dispositivo</strong>, en el almacenamiento privado de la aplicación, y nunca sale de tu móvil.</p>
   <p>IngeFicha no tiene servidor propio, no realiza llamadas de red, no usa analítica ni publicidad, y no accede a tu ubicación, contactos, cámara, micrófono ni ningún otro dato personal.</p>
 
   <h2>Permisos que solicita y para qué</h2>
@@ -42,11 +42,23 @@
     <li><strong>Notificaciones</strong>: para poder mostrarte el aviso de fichaje a la hora configurada.</li>
     <li><strong>Alarmas exactas</strong>: para que el aviso suene puntual, a la hora exacta que has elegido.</li>
     <li><strong>Ignorar la optimización de batería</strong>: para evitar que el sistema operativo retrase o cancele el aviso cuando el teléfono lleva un rato sin usarse.</li>
+    <li><strong>Lectura del calendario</strong>: para mostrarte las reuniones del día en la pantalla de Calendario. Es opcional y solo se solicita al entrar en esa pantalla; el resto de la aplicación funciona con normalidad sin concederlo. Ver el apartado siguiente.</li>
   </ul>
-  <p>Ninguno de estos permisos se usa para recopilar ni transmitir información: solo sirven para que el propio recordatorio funcione de forma fiable en tu dispositivo.</p>
+  <p>Ninguno de estos permisos se usa para recopilar ni transmitir información: solo sirven para que las funciones de la aplicación operen de forma fiable en tu dispositivo.</p>
 
-  <h2>Aplicación de terceros (ZConnect)</h2>
-  <p>Al tocar "Fichar", IngeFicha abre la aplicación ZConnect ya instalada en tu dispositivo para que completes el fichaje. IngeFicha no accede a los datos de ZConnect ni interactúa con ella más allá de abrirla; el tratamiento de tus datos dentro de ZConnect se rige por la política de privacidad de esa aplicación.</p>
+  <h2>Acceso al calendario</h2>
+  <p>IngeFicha solicita el permiso de lectura de calendario (<code>READ_CALENDAR</code>) con la única finalidad de mostrarte, dentro de la propia aplicación, las reuniones del día que figuran en los calendarios ya sincronizados en tu dispositivo (por ejemplo, la cuenta de correo corporativa de Office 365 que tengas añadida en el móvil).</p>
+  <ul>
+    <li>El acceso es <strong>exclusivamente de lectura</strong>: la aplicación no crea, modifica ni elimina eventos.</li>
+    <li>La información del calendario <strong>se procesa en el propio dispositivo</strong>: no se almacena, no se transmite a servidores del desarrollador y no se comparte con terceros.</li>
+    <li><strong>Eres tú quien decide qué calendarios se consultan.</strong> De partida no se consulta ninguno: debes marcarlos manualmente en la propia pantalla de Calendario. Lo único que se guarda en el dispositivo es la lista de calendarios que has elegido, no su contenido.</li>
+    <li>El permiso <strong>es opcional y revocable</strong>: se solicita solo al abrir la pantalla de Calendario y puedes retirarlo en cualquier momento desde los ajustes del sistema.</li>
+  </ul>
+  <p>La aplicación no accede a tu buzón de correo, a tus contactos ni a tus credenciales.</p>
+
+  <h2>Aplicaciones de terceros (ZConnect y SimpliVend)</h2>
+  <p>Al tocar "Fichar", IngeFicha abre la aplicación ZConnect ya instalada en tu dispositivo para que completes el fichaje. De la misma forma, el acceso directo "Café" abre la aplicación SimpliVend. Si alguna de ellas no está instalada, IngeFicha puede ofrecerte abrir Google Play para buscarla.</p>
+  <p>IngeFicha no accede a los datos de esas aplicaciones ni interactúa con ellas más allá de abrirlas; el tratamiento de tus datos dentro de cada una se rige por su propia política de privacidad.</p>
 
   <h2>Cambios en esta política</h2>
   <p>Si esta política cambia en el futuro, se actualizará esta misma página con la nueva fecha de revisión.</p>
